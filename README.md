@@ -11,25 +11,7 @@ Input principal, interest rate, compounding frequency, and years.
 
 Calculates compound interest using the formula:
 
-𝐴
-=
-𝑃
-×
-(
-1
-+
-𝑟
-𝑛
-)
-𝑛
-𝑡
-A=P×(1+
-n
-r
-	​
-
-)
-nt
+A=P×(1+nr​)nt
 
 Where:
 
